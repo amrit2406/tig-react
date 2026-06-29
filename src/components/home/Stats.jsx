@@ -66,10 +66,10 @@ export default function Stats() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
               {/* Decorative corner accents */}
-              <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-blue-600/20"></div>
+              {/* <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-blue-600/20"></div>
               <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-blue-600/20"></div>
               <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-blue-600/20"></div>
-              <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-blue-600/20"></div>
+              <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-blue-600/20"></div> */}
               
               <div>
                 {/* Enhanced number display with animation */}

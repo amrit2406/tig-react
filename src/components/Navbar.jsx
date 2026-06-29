@@ -29,7 +29,7 @@ export default function Navbar() {
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
         isScrolled 
           ? 'bg-slate-900/90 backdrop-blur-lg py-4 border-b border-slate-800 shadow-lg' 
-          : 'bg-transparent py-6'
+          : 'bg-slate-900/90 py-6'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
